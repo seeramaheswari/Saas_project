@@ -50,11 +50,9 @@ churned — Churn status (Yes/No)
 ### Objective: Understand how subscription plans perform across different countries.
 
 #### Operations Performed:
-```
-Grouped users by country and plan
-Applied COUNT() aggregation to measure distribution
-Visualized using Seaborn count plots
 
+
+```
 Insight:
 Identifies high-performing regions for specific plans → useful for localized pricing and marketing strategies.
 ```
