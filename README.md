@@ -58,9 +58,9 @@ Visualized using Seaborn count plots
 Insight:
 Identifies high-performing regions for specific plans → useful for localized pricing and marketing strategies.
 ```
-## 2. 📊 Signup Trends (Growth vs Drop-off)
+## 2. 📊 Signup Trends 
 
-### Objective: Analyze user acquisition and inactivity trends over time.
+### Objective: Analyze user sign ups trends over time.
 
 #### Operations Performed:
 ```
