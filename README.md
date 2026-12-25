@@ -49,75 +49,49 @@ churned — Churn status (Yes/No)
 
 ### Objective: Understand how subscription plans perform across different countries.
 
-#### Operations Performed:
+<img width="571" height="432" alt="image" src="https://github.com/user-attachments/assets/fc27efd6-01e4-40f0-9495-bb3fcd987ba7" />
 
+**Insight:**
 
-```
-Insight:
-Identifies high-performing regions for specific plans → useful for localized pricing and marketing strategies.
-```
-## 2. 📊 Signup Trends 
+>Identifies high-performing regions for specific plans → useful for localized pricing and marketing strategies.
 
-### Objective: Analyze user sign ups trends over time.
+## 2. 📊 Signup Trend Vs Churn Trend
 
-#### Operations Performed:
-```
-Extracted signup_month from signup_date
-Derived last_activity_month from last_activity_date
-Grouped by months and applied COUNT()
-Visualized using Matplotlib line charts
+### Objective: Analyze User sign ups Vs User Churn trends over time.
 
-Insight:
+<img width="989" height="490" alt="image" src="https://github.com/user-attachments/assets/6e21e908-08a9-430f-986b-b190ec17dd84" />
 
-Tracks active vs inactive users over time
-Helps detect seasonality, growth spikes, or churn signals
-```
+**Insight:**
+
+>Tracks New signups vs leaving users over time.
+>Helps detect seasonality, growth spikes, or churn signals.
+
 ## 3. 🎯 Acquisition Channel Performance
 
-### Objective: Measure effectiveness of marketing channels.
+### Objective: Measure effectiveness of User Sign ups By Acquisition Channel .
 
-#### Operations Performed:
-```
-Grouped data by acquisition_channel and plan
-Calculated:
-Total users (COUNT)
-Total revenue (SUM(revenue))
+<img width="571" height="433" alt="image" src="https://github.com/user-attachments/assets/43830f8b-5c22-45dd-8e65-89c84ec9ba3b" />
 
-Insight:
+**Insight:**
 
 Identifies high ROI channels
 Supports budget allocation decisions
-```
+
 ## 4. 👤 Customer Behavior Analysis
 
 ### Objective: Understand how users interact with the product before becoming inactive.
 
-#### Operations Performed:
-```
-Filtered events between:
-signup_date and last_activity_date
-Analyzed:
-Frequency of event_type
-Relation with days_inactive
-
-Insight:
+**Insight:**
 
 Detects engagement patterns leading to churn
 Helps identify critical features that retain users
-```
+
 ## 5. 🔁 Cohort Retention Analysis
 
 ### Objective: Measure how well users are retained over time.
 
-#### Operations Performed:
-```
-Created cohorts using cohort_month
-Calculated cohort_index (months since signup)
-Aggregated active users per cohort over time
-Built retention matrix
-
-Insight:
+**Insight:**
 
 Reveals user retention decay patterns
 Helps evaluate product stickiness and onboarding effectiveness
-```
+
